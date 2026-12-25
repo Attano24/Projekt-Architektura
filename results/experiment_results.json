@@ -1,0 +1,96 @@
+{
+  "normal": [
+    {
+      "strategy_key": "manual_high",
+      "strategy_name": "Ręczna — wysoka moc (46 dBm)",
+      "scenario": "normal",
+      "steps": 200,
+      "num_users": 60,
+      "total_dropped_calls": 52,
+      "avg_sinr_db": 11.95,
+      "avg_edge_p10_sinr_db": 1.59,
+      "avg_interference_dbm": -61.04,
+      "total_handovers": 23,
+      "total_ping_pongs": 0,
+      "avg_total_power_watts": 278.68,
+      "avg_connected_ratio_pct": 96.24
+    },
+    {
+      "strategy_key": "manual_low",
+      "strategy_name": "Ręczna — niska moc (31 dBm)",
+      "scenario": "normal",
+      "steps": 200,
+      "num_users": 60,
+      "total_dropped_calls": 24,
+      "avg_sinr_db": 13.9,
+      "avg_edge_p10_sinr_db": 1.52,
+      "avg_interference_dbm": -79.56,
+      "total_handovers": 70,
+      "total_ping_pongs": 0,
+      "avg_total_power_watts": 8.81,
+      "avg_connected_ratio_pct": 95.21
+    },
+    {
+      "strategy_key": "naive_rule",
+      "strategy_name": "Naiwna reguła (ślepe wyrównywanie)",
+      "scenario": "normal",
+      "steps": 200,
+      "num_users": 60,
+      "total_dropped_calls": 11,
+      "avg_sinr_db": 13.68,
+      "avg_edge_p10_sinr_db": 3.06,
+      "avg_interference_dbm": -66.46,
+      "total_handovers": 64,
+      "total_ping_pongs": 0,
+      "avg_total_power_watts": 136.22,
+      "avg_connected_ratio_pct": 99.38
+    },
+    {
+      "strategy_key": "adaptive_son",
+      "strategy_name": "Algorytm SON (CCO + MLB + COC)",
+      "scenario": "normal",
+      "steps": 200,
+      "num_users": 60,
+      "total_dropped_calls": 2,
+      "avg_sinr_db": 16.12,
+      "avg_edge_p10_sinr_db": 4.85,
+      "avg_interference_dbm": -73.41,
+      "total_handovers": 70,
+      "total_ping_pongs": 0,
+      "avg_total_power_watts": 57.23,
+      "avg_connected_ratio_pct": 99.93
+    }
+  ],
+  "outage_gNB3": [
+    {
+      "strategy_key": "manual_mid_outage",
+      "strategy_name": "Ręczna (stała 44 dBm) — brak reakcji",
+      "scenario": "outage_gNB3",
+      "steps": 200,
+      "num_users": 60,
+      "total_dropped_calls": 36,
+      "avg_sinr_db": 11.79,
+      "avg_edge_p10_sinr_db": -0.01,
+      "avg_interference_dbm": -65.14,
+      "total_handovers": 56,
+      "total_ping_pongs": 0,
+      "avg_total_power_watts": 163.15,
+      "avg_connected_ratio_pct": 94.19
+    },
+    {
+      "strategy_key": "adaptive_son_outage",
+      "strategy_name": "Algorytm SON (CCO + MLB + COC)",
+      "scenario": "outage_gNB3",
+      "steps": 200,
+      "num_users": 60,
+      "total_dropped_calls": 6,
+      "avg_sinr_db": 13.81,
+      "avg_edge_p10_sinr_db": 2.5,
+      "avg_interference_dbm": -73.89,
+      "total_handovers": 92,
+      "total_ping_pongs": 0,
+      "avg_total_power_watts": 54.52,
+      "avg_connected_ratio_pct": 99.8
+    }
+  ]
+}

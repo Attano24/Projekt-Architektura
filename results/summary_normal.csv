@@ -1,0 +1,5 @@
+strategy_key,strategy_name,scenario,steps,num_users,total_dropped_calls,avg_sinr_db,avg_edge_p10_sinr_db,avg_interference_dbm,total_handovers,total_ping_pongs,avg_total_power_watts,avg_connected_ratio_pct
+manual_high,Ręczna — wysoka moc (46 dBm),normal,200,60,52,11.95,1.59,-61.04,23,0,278.68,96.24
+manual_low,Ręczna — niska moc (31 dBm),normal,200,60,24,13.9,1.52,-79.56,70,0,8.81,95.21
+naive_rule,Naiwna reguła (ślepe wyrównywanie),normal,200,60,11,13.68,3.06,-66.46,64,0,136.22,99.38
+adaptive_son,Algorytm SON (CCO + MLB + COC),normal,200,60,2,16.12,4.85,-73.41,70,0,57.23,99.93
